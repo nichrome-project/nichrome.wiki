@@ -3,16 +3,16 @@ Pro**b**Log is a _probabilistic_ version of Prolog. A ProbLog program defines a 
 
 ```
 // an example of ProbLog program
-1.0: likes(X,Y):- friendof(X,Y). // r1
-0.8: likes(X,Y):- friendof(X,Z), likes(Z,Y). //r2
-0.5: friendof(john,mary). // r3
-0.5: friendof(mary,pedro). // r4
-0.5: friendof(mary,tom). // r5
-0.5: friendof(pedro,tom). // r6
+1.0: likes(X,Y):- friendof(X,Y). 
+0.8: likes(X,Y):- friendof(X,Z), likes(Z,Y). 
+0.5: friendof(john,mary). 
+0.5: friendof(mary,pedro). 
+0.5: friendof(mary,tom). 
+0.5: friendof(pedro,tom).
 ```
 The above ProbLog program describes a distribution over 64 (2^6) logic programs.
 ```
-// the probability of this program {r1,r3,r4}:
+// the probability of this program
 // 1.0 * (1-0.8) * 0.5 * 0.5 * (1-0.5) * (1-0.5) = 0.0125
 likes(X,Y):- friendof(X,Y).
 friendof(john,mary).
