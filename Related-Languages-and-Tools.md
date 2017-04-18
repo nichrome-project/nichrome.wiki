@@ -1,5 +1,5 @@
 # ProbLog
-Pro**b**Log is a _probabilistic_ version of Prolog. Each logical rule is attached with some probability, which is the likelihood of belonging to a randomly sampled program. Probabilities are mutually independent. 
+Pro**b**Log is a **probabilistic** version of Prolog. A ProbLog program defines a _distribution_ over logic programs by specifying for each clause the probability that it belongs to a randomly sampled program, and these probabilities are mutually independent.
 
 ```
 // an example of ProbLog program
