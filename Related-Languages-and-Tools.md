@@ -10,7 +10,7 @@ Pro**b**Log is a _probabilistic_ version of Prolog. A ProbLog program defines a 
 0.5: friendof(mary,tom). 
 0.5: friendof(pedro,tom).
 ```
-The above ProbLog program describes a distribution over 64 (2^6) logic programs.
+The above ProbLog program describes a distribution over 64 (2^6) logic programs, one of which could be as follows:
 ```
 // the probability of this program
 // 1.0 * (1-0.8) * 0.5 * 0.5 * (1-0.5) * (1-0.5) = 0.0125
@@ -19,4 +19,13 @@ friendof(john,mary).
 friendof(mary,pedro).
 ```
 
-The semantics of ProbLog is then defined by the success probability of a query, which corresponds to the probability that the query succeeds in a randomly sampled program. The success probability of ProbLog queries can be computed using a reduction to a _monotone DNF formula_, whose probability can then be determined using _BDDs_.
+The semantics of ProbLog is then defined by the success probability of a query, which corresponds to the probability that the query succeeds in a randomly sampled program. 
+
+```
+// the success probability of likes(john,tom): 
+P({r1,r2,r3,r5}) + P({r1,r2,r3,r5,r6}) + P({r1,r2,r3,r4,r5}) + P({r1,r2,r3,r4,r6}) + P({r1,r2,r3,r4,r5,r6}) = 0.25
+```
+The success probability of ProbLog queries can be computed using a reduction to a _monotone DNF formula_, whose probability can then be determined using _BDDs_.
+
+the success probability query `` will be the sum of probabilities of programs in which `likes(john,tom)` can be derived:
+
