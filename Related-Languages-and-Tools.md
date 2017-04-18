@@ -1,5 +1,6 @@
 # ProbLog
-Pro**b**Log is a _probabilistic_ version of Prolog. A ProbLog program defines a **distribution** over logic programs by specifying for each clause the probability that it belongs to a randomly sampled program, and these probabilities are mutually independent.
+Pro**b**Log is a _probabilistic_ version of Prolog. A ProbLog program defines a _**distribution**_ over logic programs by specifying for each clause the probability that it belongs to a randomly sampled program, and these probabilities are mutually independent. 
+For example, the following piece of code shows a ProbLog program, which describes the distribution over 64 (2^6) logic programs.
 
 ```
 // an example of ProbLog program
