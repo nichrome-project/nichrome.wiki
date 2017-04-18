@@ -19,7 +19,7 @@ friendof(john,mary).
 friendof(mary,pedro).
 ```
 
-The semantics of ProbLog is then defined by the success probability of a query, which corresponds to the probability that the query succeeds in a randomly sampled program. That is, the sum of probabilities of programs in which the queried tuple can be derived. For example,
+The semantics of ProbLog is then defined by the success probability of a query, which corresponds to the probability that the query succeeds in a randomly sampled program. That is, the sum of probabilities of programs in which the query can be derived, e.g.
 ```
 // the success probability of query likes(john,tom): 
 P({r1,r2,r3,r5}) + P({r1,r2,r3,r5,r6}) + P({r1,r2,r3,r4,r5}) + P({r1,r2,r3,r4,r6}) + P({r1,r2,r3,r4,r5,r6}) = 0.25
