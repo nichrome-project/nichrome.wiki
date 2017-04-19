@@ -1,1 +1,0 @@
-[DeepDive](http://deepdive.stanford.edu/)
