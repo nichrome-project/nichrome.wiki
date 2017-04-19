@@ -6,6 +6,7 @@ Languages
 * [Markov Logic Network](http://alchemy.cs.washington.edu/papers/)
 * [Probabilistic Soft Logic](http://psl.linqs.org/)
 * [PRISM](http://rjida.meijo-u.ac.jp/prism/)
+* [VentureScript](http://probcomp.csail.mit.edu/venture/index.html)
 * (Datalog related) [Semmle QL](https://semmle.com/products/semmle-ql/)
 * (Datalog related) [Datomic](http://www.datomic.com/)
 
@@ -16,7 +17,9 @@ Tools
 * [DeepDive](http://deepdive.stanford.edu/) (2013 ~ )
 * [Weighted First-Order Model Counting](https://dtai.cs.kuleuven.be/software/wfomc/)
 * [Dimple](http://dimple.probprog.org/)
-* 
+* [ProbCog](https://github.com/opcode81/ProbCog/wiki)
+* [Venture](http://probcomp.csail.mit.edu/venture/index.html)
+
 
 Other related work
 * http://probabilistic-programming.org/wiki/Home
