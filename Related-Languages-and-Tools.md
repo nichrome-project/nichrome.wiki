@@ -25,6 +25,4 @@ The semantics of ProbLog is then defined by the success probability of a query, 
 P({r1,r2,r3,r5}) + P({r1,r2,r3,r5,r6}) + P({r1,r2,r3,r4,r5}) + P({r1,r2,r3,r4,r6}) + P({r1,r2,r3,r4,r5,r6}) = 0.25
 // where {..ri..} represents a program, which contains the i-th rule of the original ProbLog program
 ```
-The success probability of ProbLog queries can be computed using a reduction to a _monotone DNF formula_, whose probability can then be determined using _BDDs_.
-
-
+The success probability of ProbLog queries can be computed using a reduction to a _monotone DNF formula_, whose probability can then be determined using _BDDs_. An approximate algorithm is to combine _iterative deepening_ search with BDD.
