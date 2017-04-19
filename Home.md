@@ -26,4 +26,3 @@ Tools
 
 Other related work
 * http://probabilistic-programming.org/wiki/Home
-* 
