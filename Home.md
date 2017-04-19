@@ -9,6 +9,7 @@ Languages
 * [Church](http://projects.csail.mit.edu/church/wiki/Church)
 * [PRISM](http://rjida.meijo-u.ac.jp/prism/)
 * [VentureScript](http://probcomp.csail.mit.edu/venture/index.html)
+* (Datalog related) [LogiQL](https://developer.logicblox.com/playground/)
 * (Datalog related) [Semmle QL](https://semmle.com/products/semmle-ql/)
 * (Datalog related) [Datomic](http://www.datomic.com/)
 
