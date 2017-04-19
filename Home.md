@@ -1,4 +1,4 @@
-There are many languages and tools developed in recent years, which also involve hard and soft constraints.
+There are many related languages and tools developed in recent years.
 
 Languages
 * [Probabilistic C](http://www.robots.ox.ac.uk/~brooks/probabilistic-c/)
