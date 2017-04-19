@@ -1,7 +1,7 @@
-There are many related languages and tools, which involve hard and soft constraints.
+There are many languages and tools developed in recent years, which also involve hard and soft constraints.
 
 Languages
-* probabilistic prolog
+* Probabilistic Prolog
 * Markov Logic Network
 * Probabilistic Soft Logic 
 
