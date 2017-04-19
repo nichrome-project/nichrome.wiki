@@ -3,8 +3,10 @@ There are many related languages and tools developed in recent years.
 Languages
 * [Probabilistic C](http://www.robots.ox.ac.uk/~brooks/probabilistic-c/)
 * [Probabilistic Prolog](https://dtai.cs.kuleuven.be/problog/index.html)
-* [Markov Logic Network](http://alchemy.cs.washington.edu/papers/)
+* [Markov Logic](http://alchemy.cs.washington.edu/papers/)
+* [Bayesian Logic](http://bayesianlogic.github.io/)
 * [Probabilistic Soft Logic](http://psl.linqs.org/)
+* [Church](http://projects.csail.mit.edu/church/wiki/Church)
 * [PRISM](http://rjida.meijo-u.ac.jp/prism/)
 * [VentureScript](http://probcomp.csail.mit.edu/venture/index.html)
 * (Datalog related) [Semmle QL](https://semmle.com/products/semmle-ql/)
@@ -19,6 +21,7 @@ Tools
 * [Dimple](http://dimple.probprog.org/)
 * [ProbCog](https://github.com/opcode81/ProbCog/wiki)
 * [Venture](http://probcomp.csail.mit.edu/venture/index.html)
+
 
 
 Other related work
