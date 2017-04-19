@@ -1,5 +1,5 @@
 Welcome to the nichrome wiki!
 
 Related Languages and Tools
-* Prolog
+* Pro__b__Log / ProbLog2
 * 
